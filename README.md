@@ -1,16 +1,9 @@
 
 # Meme Generator 
 
-Live Demo  [Visit Site](https://nand-react4-autorepo.vercel.app)
-
-![Meme Generator Banner](https://github.com/sumayya-yasin/NAND-React4-Autorepo/blob/main/src/assets/banner.png)
-
-
-
-##  About the Project
-
 This project is part of the **Learn React** course by **Scrimba**. It features a Meme Generator built using React. The app integrates with the **imgflip API** to fetch meme images and allows users to generate custom memes by adding top and bottom text to any image.
 
+Live Demo  [Visit Site](https://meme-generator-one-taupe.vercel.app/)
 
 
 ##  Features
@@ -46,11 +39,6 @@ This project is part of the **Learn React** course by **Scrimba**. It features a
 4. As the user types, the text appears **instantly** on the meme image (top and bottom).
 5. On clicking the **Get a new meme image** button, a random image is picked from the stored 100 images.
 
-
-
-##  Live Site
-
-[🔗 Open Meme Generator](https://meme-generator-one-taupe.vercel.app/)
 
 
 ##  Folder Structure 
