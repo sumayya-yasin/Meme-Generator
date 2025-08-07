@@ -1,12 +1,70 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Meme Generator 
 
-Currently, two official plugins are available:
+Live Demo  [Visit Site](https://nand-react4-autorepo.vercel.app)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+![Meme Generator Banner](https://github.com/sumayya-yasin/NAND-React4-Autorepo/blob/main/src/assets/banner.png)
 
-## Expanding the ESLint configuration
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+##  About the Project
+
+This project is part of the **Learn React** course by **Scrimba**. It features a Meme Generator built using React. The app integrates with the **imgflip API** to fetch meme images and allows users to generate custom memes by adding top and bottom text to any image.
+
+
+
+##  Features
+
+-  Fetches 100 images on the first load from the **imgflip API**
+-  Stores the 100 images in memory (array) for reuse
+-  Real-time top and bottom text input that reflects instantly on the image
+-  "Get a new meme image" button gives a random meme image from the stored images using a `Math.random()` function
+
+
+
+##  Screenshots
+
+<p align="center">
+  <img src="https://github.com/sumayya-yasin/Meme-Generator/blob/main/src/images/meme-generator.png" alt="Initial Load" width="400"/>
+</p>
+
+
+##  Tech Stack
+
+- React
+- JavaScript
+- HTML5 + CSS3
+- IMGFLIP API (for memes images)
+
+
+
+##  How It Works
+
+1. When the app loads, it fetches 100 meme images from the imgflip API.
+2. These images are stored in a local array.
+3. The user can input **Top Text** and **Bottom Text** using two input fields.
+4. As the user types, the text appears **instantly** on the meme image (top and bottom).
+5. On clicking the **Get a new meme image** button, a random image is picked from the stored 100 images.
+
+
+
+##  Live Site
+
+[🔗 Open Meme Generator](https://meme-generator-one-taupe.vercel.app/)
+
+
+##  Folder Structure 
+
+```
+/src
+ ┣ /images         → All static images used in README & UI
+ ┣ /components      → React components like MemeCanvas, Inputs
+ ┣ App.jsx          → Main App logic including random image & state management
+ ┗ index.js         → ReactDOM entry point
+```
+
+
+
+##  License
+
+MIT License — free to use, modify, and extend with credit.
